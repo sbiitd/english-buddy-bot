@@ -1,0 +1,41 @@
+# Виртуальное окружение
+venv/
+venv/__pycache__/
+venv/Scripts/
+venv/Lib/
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Аудиофайлы озвучки (создаются при работе бота)
+voices/
+*.mp3
+
+# Секретные данные
+.env
+config.py
+token.txt
+*.env
+
+# База данных (содержит личные данные пользователей)
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи
+*.log
+logs/
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+desktop.ini
